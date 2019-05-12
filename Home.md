@@ -21,7 +21,7 @@ TBD
 
 Jikca has relatively minimal requirements, and some helper scripts to try to make setup easier. Unfortunately we can not automate the installation or preparation of everything. To wit, these are prerequisites to begin:
 
-* **A Python 3 language interpreter.** The codebase is tested against [CPython](https://www.python.org/), the default or standard interpreter often pre-installed on many UNIX and UNIX-like systems, and Pypy, an "optimizing" interpreter itself written in Python suitable for very large or complex worlds… universes… or multiverses.
+* **A Python 3 language interpreter.** The codebase is tested against [CPython](https://www.python.org/), the default or standard interpreter often pre-installed on many UNIX and UNIX-like systems, and [Pypy](https://pypy.org), an "optimizing" interpreter itself written in Python suitable for very large or complex worlds… universes… or multiverses.
 
 * **A MongoDB database storage server.** This _must not_ be exposed to the internet. We always recommend running the latest version, but any version >= 4.0 should be sufficient to reliably persist a game world.
 
