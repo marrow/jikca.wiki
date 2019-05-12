@@ -54,15 +54,24 @@ As a core feature of the Python 3 language, you can execute the following in a t
    . bin/activate
    ```
 
-4. Install the version of the service you need. "Extras" are used to declare the group of additional packages that will be automatically pulled in when invoking the command.
+#### Installing Jikca
+
+There are several different scenarios under which you might be installing and running this application. TO facilitate only installing the minimal amount of additional code required, we have partitioned our third-party dependencies into tagged "extra" requirements.
+
+1. Support a **local, single player experience**.
    
    ```sh
-   # Support a local, single player experience.
    pip install 'jikca[single]'
+   ```
+
+2. Only install the **client components**, not server or engine, so that you may easily connect to and participate on an instance running elsewhere.
    
-   # Only install the client components, not server or engine.
+   ```sh
    pip install 'jikca[client]'
+   ```
+
+3. Only install the bare minimum required to **host a running game world**, ignoring all game client concerns.
    
-   # Do not install client components, only the server and game engine.
+   ```sh
    pip install 'jikca[host]'
    ```
