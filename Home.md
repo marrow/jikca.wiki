@@ -22,7 +22,7 @@ Jikca has relatively minimal requirements, and some helper scripts to try to mak
 
 * **A Python 3 language interpreter.** The codebase is tested against [CPython](https://www.python.org/), the default or standard interpreter often pre-installed on many UNIX and UNIX-like systems, and Pypy, an "optimizing" interpreter itself written in Python suitable for very large or complex worlds… universes… or multiverses.
 
-* **A MongoDB database storage server.**. This _must not_ be exposed to the internet.
+* **A MongoDB database storage server.** This _must not_ be exposed to the internet. We always recommend running the latest version, but any version >= 4.0 should be sufficient to reliably persist a game world.
 
 
 ### Installation Instructions
