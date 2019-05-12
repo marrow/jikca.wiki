@@ -7,7 +7,8 @@
 > A deep `male voice` shouts over the ambient din, “Someone shot the `food`!”
 
 1. [Introduction & Overview](#introduction--overview)
-2. [Installation Instructions](#installation-instructions)
+2. [Requirements](#requirements)
+3. [Installation Instructions](#installation-instructions)
 
 ---
 
